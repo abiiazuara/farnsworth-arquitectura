@@ -1,0 +1,1 @@
+Extrae todos los archivos y abre index.html. Para GitHub Pages sube index.html, style.css, script.js y la carpeta assets conservando sus nombres. Los videos de campaña y el nombre del docente siguen pendientes. No se necesitan librerías externas.
